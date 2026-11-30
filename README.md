@@ -1,5 +1,7 @@
 # 💬 slack-react 🚀
 
+[![circus](https://build.brkn.lol/badge/slack-react.svg)](https://build.brkn.lol/badge/slack-react)
+
 Automate your Slack reactions! This Python project allows you to automatically
 add emoji reactions to Slack messages. The emojis are generated based on a 
 user-provided message, with each character in the message converted to a 
